@@ -1,14 +1,14 @@
-# 📘 DeFiPy: Python SDK for On-chain Analytics
+# 📘 DeFiPy v2: Python SDK for Agentic DeFi
 
 **A quantitative and computational guide to decentralized finance using Python.**
 
-*DeFiPy: Python SDK for On-chain Analytics* accompanies the open-source analytics framework [**DeFiPy**](https://defipy.org) and provides a structured, reproducible foundation for DeFi modeling, simulation, and risk analysis. It unifies the mathematical, programmatic, and architectural components of decentralized finance into an executable, open research framework.
+*DeFiPy v2: Python SDK for Agentic DeFi* accompanies the open-source analytics framework [**DeFiPy**](https://defipy.org) and provides a structured, reproducible foundation for DeFi modeling, simulation, and risk analysis. It unifies the mathematical, programmatic, and architectural components of decentralized finance into an executable, open research framework.
 
 ---
 
 ## 🧭 Overview
 
-This repository contains the **Jupyter notebooks** for the *DeFiPy TextBook* which is a comprehensive technical reference for the `defipy` ecosystem. The notebooks match version 2 of the book, and were run with **DeFiPy 2.2.5**.
+This repository contains the **Jupyter notebooks** for the *DeFiPy TextBook* which is a comprehensive technical reference for the `defipy` ecosystem. The notebooks match the second edition of the book, and were run with **DeFiPy 2.2.5**.
 
 The book introduces:
 
@@ -126,7 +126,7 @@ Put it in place of the same placeholder in the notebook. Keep your key out of an
 If you use this book or its code in your research or coursework, please cite:
 
 ```
-Moore, I. (2025). DeFiPy: Python SDK for On-chain Analytics.
+Moore, I. (2026). DeFiPy v2: Python SDK for Agentic DeFi (2nd ed.).
 DeFiPy.org, Apache-2.0.
 ```
 
@@ -151,5 +151,5 @@ All examples, text, and notebooks are distributed on an “AS IS” basis, witho
 
 ---
 
-**© 2025 defipy-devs / Ian Moore and contributors.**  
+**© 2025–2026 defipy-devs / Ian Moore and contributors.**  
 Building open, deterministic analytics for decentralized finance.
