@@ -71,13 +71,19 @@ cd defipy-book
 
 # Create an environment, and install everything the notebooks need
 python -m venv .venv && source .venv/bin/activate
-pip install "defipy[chain,mcp]==2.2.5" matplotlib jupyterlab
+pip install -r requirements.txt
 
 # Launch
 jupyter lab
 ```
 
-The notebooks marked *core* above also run without the extras: `pip install defipy==2.2.5 matplotlib jupyterlab`.
+[`requirements.txt`](requirements.txt) lists the versions that the book was run with. Newer versions may print different numbers.
+
+The notebooks marked *core* above also run without the extras:
+
+```bash
+pip install defipy==2.2.5 uniswappy==1.7.11 balancerpy==1.1.1 stableswappy==1.1.1 matplotlib jupyterlab
+```
 
 ### Python version
 

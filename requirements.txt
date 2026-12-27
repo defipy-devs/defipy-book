@@ -1,0 +1,28 @@
+# The versions that this edition of the book was run with.
+# Newer versions may print different numbers.
+#
+#   pip install -r requirements.txt
+
+# DeFiPy and its pool packages
+defipy[chain,mcp]==2.2.5
+uniswappy==1.7.11
+balancerpy==1.1.1
+stableswappy==1.1.1
+
+# On-chain data (chapters 8 to 12) and MCP (chapter 11)
+web3scout==1.0.0
+web3==6.20.4
+mcp==1.30.0
+
+# Numbers, tables, and plots. The versions depend on your Python version,
+# so these lines only rule out the next major release.
+numpy>=1.21,<3
+scipy>=1.7.3,<2
+pandas>=1.3,<4
+gmpy2>=2.1,<3
+pydantic>=2.11,<3
+bokeh>=3.3,<4
+matplotlib>=3.5,<4
+
+# To run the notebooks
+jupyterlab>=4,<5
