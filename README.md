@@ -126,7 +126,7 @@ Put it in place of the same placeholder in the notebook. Keep your key out of an
 If you use this book or its code in your research or coursework, please cite:
 
 ```
-Moore, I. (2026). DeFiPy v2: Python SDK for Agentic DeFi (2nd ed.).
+Moore, I. (2027). DeFiPy v2: Python SDK for Agentic DeFi (2nd ed.).
 DeFiPy.org, Apache-2.0.
 ```
 
@@ -151,5 +151,5 @@ All examples, text, and notebooks are distributed on an “AS IS” basis, witho
 
 ---
 
-**© 2025–2026 defipy-devs / Ian Moore and contributors.**  
+**© 2025–2027 defipy-devs / Ian Moore and contributors.**  
 Building open, deterministic analytics for decentralized finance.
