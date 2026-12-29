@@ -82,7 +82,7 @@ jupyter lab
 The notebooks marked *core* above also run without the extras:
 
 ```bash
-pip install defipy==2.3.2 uniswappy==1.7.15 balancerpy==1.2.0 stableswappy==1.2.0 matplotlib jupyterlab
+pip install defipy==2.3.2 uniswappy==1.7.16 balancerpy==1.2.0 stableswappy==1.2.0 matplotlib jupyterlab
 ```
 
 ### Python version
