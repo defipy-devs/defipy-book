@@ -4,13 +4,13 @@
 #   pip install -r requirements.txt
 
 # DeFiPy and its pool packages
-defipy[chain,mcp]==2.2.5
-uniswappy==1.7.11
-balancerpy==1.1.1
-stableswappy==1.1.1
+defipy[chain,mcp]==2.3.2
+uniswappy==1.7.15
+balancerpy==1.2.0
+stableswappy==1.2.0
 
 # On-chain data (chapters 8 to 12) and MCP (chapter 11)
-web3scout==1.0.0
+web3scout==1.0.2
 web3==6.20.4
 mcp==1.30.0
 

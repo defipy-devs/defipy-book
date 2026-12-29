@@ -8,7 +8,7 @@
 
 ## 🧭 Overview
 
-This repository contains the **Jupyter notebooks** for the *DeFiPy TextBook* which is a comprehensive technical reference for the `defipy` ecosystem. The notebooks match the second edition of the book, and were run with **DeFiPy 2.2.5**.
+This repository contains the **Jupyter notebooks** for the *DeFiPy TextBook* which is a comprehensive technical reference for the `defipy` ecosystem. The notebooks match the second edition of the book, and were run with **DeFiPy 2.3.2**.
 
 The book introduces:
 
@@ -82,7 +82,7 @@ jupyter lab
 The notebooks marked *core* above also run without the extras:
 
 ```bash
-pip install defipy==2.2.5 uniswappy==1.7.11 balancerpy==1.1.1 stableswappy==1.1.1 matplotlib jupyterlab
+pip install defipy==2.3.2 uniswappy==1.7.15 balancerpy==1.2.0 stableswappy==1.2.0 matplotlib jupyterlab
 ```
 
 ### Python version
