@@ -110,7 +110,7 @@ If you type the listings from the book instead, use the path of this folder as `
 |:-------------|:-----------|
 | `Connection refused` | Start Anvil (step 2) |
 | `No such file or directory: 'forge'` | Jupyter was started before Foundry was on the path. Close it, and start it from a new terminal |
-| `Pair deployed at: 0x0000000000000000000000000000000000000000` | The Solidity script stopped with an error, which is printed next to this line. Most likely, the private key in Listing 8.12 isn't right |
+| `ScriptError` after Listing 8.12 | The Solidity script stopped with an error, which is in the message. Most likely, the private key in the listing isn't right |
 | Another address than the book's | The chain was in use already. Start over with a new one |
 | No such file `toy-pool.json` | Deploy the pool first (step 5) |
 | `arithmetic underflow or overflow` after Listing 8.15 | The key in Listing 8.12 isn't the first one. Only the first account has the tokens |

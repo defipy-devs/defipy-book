@@ -4,7 +4,7 @@
 #   pip install -r requirements.txt
 
 # DeFiPy and its pool packages
-defipy[chain,mcp]==2.3.2
+defipy[chain,mcp]==2.4.0
 uniswappy==1.7.16
 balancerpy==1.2.0
 stableswappy==1.2.0
