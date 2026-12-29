@@ -1,14 +1,14 @@
-# 📘 DeFiPy: Python SDK for On-chain Analytics
+# 📘 DeFiPy v2: Python SDK for Agentic DeFi
 
 **A quantitative and computational guide to decentralized finance using Python.**
 
-*DeFiPy: Python SDK for On-chain Analytics* accompanies the open-source analytics framework [**DeFiPy**](https://defipy.org) and provides a structured, reproducible foundation for DeFi modeling, simulation, and risk analysis. It unifies the mathematical, programmatic, and architectural components of decentralized finance into an executable, open research framework.
+*DeFiPy v2: Python SDK for Agentic DeFi* accompanies the open-source analytics framework [**DeFiPy**](https://defipy.org) and provides a structured, reproducible foundation for DeFi modeling, simulation, and risk analysis. It unifies the mathematical, programmatic, and architectural components of decentralized finance into an executable, open research framework.
 
 ---
 
 ## 🧭 Overview
 
-This repository contains the **Jupyter notebooks** for the *DeFiPy TextBook* which is a comprehensive technical reference for the `defipy` ecosystem.
+This repository contains the **Jupyter notebooks** for the *DeFiPy TextBook* which is a comprehensive technical reference for the `defipy` ecosystem. The notebooks match the second edition of the book, and were run with **DeFiPy 2.3.2**.
 
 The book introduces:
 
@@ -16,7 +16,11 @@ The book introduces:
 - **AMM mathematics** – constant-product, Balancer, and StableSwap invariants  
 - **Analytics and risk modeling** – impermanent loss, expected value, variance, stationarity  
 - **Event-driven pipelines** – Web3-based feed handling via `web3.py` and `web3scout`  
-- **Agent-based simulation** – supervisory and transition-matrix modeling of DeFi systems  
+- **State Twins** – in-memory copies of a pool that we can fork and trade against  
+- **Agentic primitives** – pool analytics with typed results, for people and for agents  
+- **MCP tools and agents** – giving language models exact math, with a person who approves each action  
+
+> **Have the first edition?** Its nine notebooks are under the tag [`first-edition`](https://github.com/defipy-devs/defipy-book/tree/first-edition). Listing numbers differ between the two.
 
 ---
 
@@ -34,71 +38,56 @@ DeFiPy integrates seamlessly with **[`web3scout`](https://github.com/defipy-devs
 
 ---
 
-## 🧱 Repository Structure
-
-```
-defipy-book/
-├─ notebooks/                # One Jupyter notebook per chapter (chapter1.ipynb … chapter9.ipynb)
-├─ LICENSE                   # Apache 2.0 License
-└─ README.md                 # This file
-```
-
-The full Jupyter notebook suite for all chapter examples lives in the [**defipy-book/notebooks**](https://github.com/defipy-devs/defipy-book/tree/main/notebooks) directory.
-
----
-
 ## 💻 Companion Notebooks
 
-All executable examples are provided as Jupyter notebooks (one per chapter) in the official [**defipy-book/notebooks**](https://github.com/defipy-devs/defipy-book/tree/main/notebooks) repository.
+There is one notebook per chapter, plus one for Appendix A. Each reproduces the code listings from the text, under the same listing numbers.
 
-Each notebook reproduces the code listings from the text and can be run locally or in Colab. After installing DeFiPy (see Installation below), clone the notebooks and launch JupyterLab:
+| Chapter | Notebook | Needs |
+|:--------|:---------|:------|
+| 1. Introduction | [`chapter1.ipynb`](notebooks/chapter1.ipynb) | core |
+| 2. DeFiPy Architecture and Core Concepts | [`chapter2.ipynb`](notebooks/chapter2.ipynb) | core |
+| 3. DeFi AMM Math | [`chapter3.ipynb`](notebooks/chapter3.ipynb) | core |
+| 4. Simulating Trades with DeFiPy | [`chapter4.ipynb`](notebooks/chapter4.ipynb) | core |
+| 5. Modeling Liquidity Pools | [`chapter5.ipynb`](notebooks/chapter5.ipynb) | core |
+| 6. Yield and Risk Assessment | [`chapter6.ipynb`](notebooks/chapter6.ipynb) | core |
+| 7. Liquidity Trees and the Dawn of AMM Nets | [`chapter7.ipynb`](notebooks/chapter7.ipynb) | core |
+| 8. Harnessing Onchain Data with Web3scout | [`chapter8.ipynb`](notebooks/chapter8.ipynb) | `chain`, an RPC endpoint, and Foundry for listings 8.10 to 8.12 |
+| 9. State Twins: In-Memory Pool Forks | [`chapter9.ipynb`](notebooks/chapter9.ipynb) | core; `chain` and an RPC endpoint for listing 9.10 |
+| 10. Agentic Primitives: Analytics for Agents | [`chapter10.ipynb`](notebooks/chapter10.ipynb) | core |
+| 11. MCP Tools: Giving Language Models Exact Math | [`chapter11.ipynb`](notebooks/chapter11.ipynb) | `mcp`; `chain` and an RPC endpoint for listing 11.14 |
+| 12. Agents: From Answers to Approved Actions | [`chapter12.ipynb`](notebooks/chapter12.ipynb) | core; `chain` and an RPC endpoint for listing 12.10 |
+| Appendix A. DeFiPy API Reference | [`appendixA.ipynb`](notebooks/appendixA.ipynb) | core |
 
-```bash
-# Install DeFiPy with full book support (needed for chapter 9)
-pip install defipy[book] jupyterlab matplotlib
-
-# Clone notebooks and launch
-git clone https://github.com/defipy-devs/defipy-book.git
-cd defipy-book/notebooks
-jupyter lab
-```
-
-> **Note:** Chapters 1–8 work with the core install (`pip install defipy`). Only chapter 9 (*Building Autonomous DeFi Agents*) requires the `[book]` extra, which pulls in `web3scout` for on-chain integration.
-
-### Setting Your RPC Endpoint
-
-To run the on-chain examples in this repository, you’ll need a reliable Ethereum JSON-RPC endpoint. The easiest option is to create a free [Infura](https://www.infura.io/) account and generate a project endpoint. Infura provides HTTPS and WebSocket gateways to Ethereum (and other chains), and integrates seamlessly with Web3.py. 
-
-To set one up you can visit [Infura](https://www.infura.io/); once you sign in:
-
-* Create a new Web3 project
-* Select Ethereum as the network
-* Copy your HTTPS endpoint, which will look like:
-
-```bash
-https://mainnet.infura.io/v3/<YOUR_API_KEY>
-```
+In chapters 9, 11, and 12, the listing that needs an RPC endpoint is switched off. Add your endpoint and set `RUN_LIVE = True` to run it.
 
 ---
 
 ## 🚀 Installation
 
-DeFiPy is installed via pip. There are two install options depending on which chapters you plan to run.
+```bash
+# Get the notebooks
+git clone https://github.com/defipy-devs/defipy-book.git
+cd defipy-book
 
+# Create an environment, and install everything the notebooks need
+python -m venv .venv && source .venv/bin/activate
+pip install -r requirements.txt
 
-### Book install 
-
-For the mathematical, analytical, and simulation chapters — which use only DeFiPy's core packages (`uniswappy`, `balancerpy`, `stableswappy`). Chapter 9 of *Hands-On AMMs with Python* — *Building Autonomous DeFi Agents* — uses live chain integration via `web3scout`. To run those examples, install the `[book]` extra:
-
+# Launch
+jupyter lab
 ```
-> pip install 'defipy[book]'
-```
 
-The `[book]` extra carries the same package set as `[chain]` (`web3scout` + `web3`). The split is intent-based — `[chain]` signals production live-state reads via LiveProvider; `[book]` signals textbook chapter 9 use. Either works for either purpose.
+[`requirements.txt`](requirements.txt) lists the versions that the book was run with. Newer versions may print different numbers.
+
+The notebooks marked *core* above also run without the extras:
+
+```bash
+pip install defipy==2.3.2 uniswappy==1.7.15 balancerpy==1.2.0 stableswappy==1.2.0 matplotlib jupyterlab
+```
 
 ### Python version
 
-DeFiPy requires **Python 3.10 or later**. Tested through Python 3.14.
+DeFiPy requires **Python 3.10 or later**.
 
 ### System libraries for gmpy2
 
@@ -114,13 +103,21 @@ brew install gmp mpfr libmpc
 sudo apt install libgmp-dev libmpfr-dev libmpc-dev
 ```
 
-### Jupyter
+### Setting Your RPC Endpoint
 
-To run the notebooks you'll also need JupyterLab and a plotting library:
+To run the on-chain examples in this repository, you’ll need a reliable Ethereum JSON-RPC endpoint. The easiest option is to create a free [Infura](https://www.infura.io/) account and generate a project endpoint. Infura provides HTTPS and WebSocket gateways to Ethereum (and other chains), and integrates seamlessly with Web3.py. 
+
+To set one up you can visit [Infura](https://www.infura.io/); once you sign in:
+
+* Create a new Web3 project
+* Select Ethereum as the network
+* Copy your HTTPS endpoint, which will look like:
 
 ```bash
-pip install jupyterlab matplotlib
+https://mainnet.infura.io/v3/<API-KEY>
 ```
+
+Put it in place of the same placeholder in the notebook. Keep your key out of any copy of the notebook that you share or commit.
 
 ---
 
@@ -129,7 +126,7 @@ pip install jupyterlab matplotlib
 If you use this book or its code in your research or coursework, please cite:
 
 ```
-Moore, I. (2025). DeFiPy: Python SDK for On-chain Analytics.
+Moore, I. (2027). DeFiPy v2: Python SDK for Agentic DeFi (2nd ed.).
 DeFiPy.org, Apache-2.0.
 ```
 
@@ -154,5 +151,5 @@ All examples, text, and notebooks are distributed on an “AS IS” basis, witho
 
 ---
 
-**© 2025 defipy-devs / Ian Moore and contributors.**  
+**© 2025–2027 defipy-devs / Ian Moore and contributors.**  
 Building open, deterministic analytics for decentralized finance.
