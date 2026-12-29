@@ -1,0 +1,12 @@
+# Written by forge
+out/
+cache/
+broadcast/
+deployments/
+
+# Python
+.venv/
+__pycache__/
+
+# Keys never belong in a repository
+.env
