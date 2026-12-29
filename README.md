@@ -8,7 +8,7 @@
 
 ## 🧭 Overview
 
-This repository contains the **Jupyter notebooks** for the *DeFiPy TextBook* which is a comprehensive technical reference for the `defipy` ecosystem. The notebooks match the second edition of the book, and were run with **DeFiPy 2.3.2**. The repository also holds the **smart contracts** for chapter 8, in [`onchain-contracts`](onchain-contracts).
+This repository contains the **Jupyter notebooks** for the *DeFiPy TextBook* which is a comprehensive technical reference for the `defipy` ecosystem. The notebooks match the second edition of the book, and were run with **DeFiPy 2.4.0**. The repository also holds the **smart contracts** for chapter 8, in [`onchain-contracts`](onchain-contracts).
 
 The book introduces:
 
@@ -84,7 +84,7 @@ jupyter lab
 The notebooks marked *core* above also run without the extras:
 
 ```bash
-pip install defipy==2.3.2 uniswappy==1.7.16 balancerpy==1.2.0 stableswappy==1.2.0 matplotlib jupyterlab
+pip install defipy==2.4.0 uniswappy==1.7.16 balancerpy==1.2.0 stableswappy==1.2.0 matplotlib jupyterlab
 ```
 
 ### Python version
