@@ -1,6 +1,6 @@
 # What chapter8.py needs: the same versions as in the book.
 defipy[chain]==2.4.0
-uniswappy==1.7.16
+uniswappy==1.7.17
 balancerpy==1.2.0
 stableswappy==1.2.0
 web3scout==1.0.2
