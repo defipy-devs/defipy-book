@@ -5,7 +5,7 @@
 
 # DeFiPy and its pool packages
 defipy[chain,mcp]==2.4.0
-uniswappy==1.7.18
+uniswappy==1.7.19
 balancerpy==1.2.0
 stableswappy==1.2.0
 
